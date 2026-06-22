@@ -237,9 +237,3 @@ Frontend runs on `http://localhost:5173`
 6. Role-based routing redirects users to their respective dashboards
 
 ---
-
-
-
-## 📄 License
-
-This project is open source and available under the [MIT License](LICENSE).
